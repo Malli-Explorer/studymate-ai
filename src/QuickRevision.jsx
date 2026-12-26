@@ -1,4 +1,4 @@
-
+import { API_BASE_URL } from './api'
 import { useEffect, useState } from 'react'
 import { supabase } from './supabase'
 import './QuickRevision.css'
@@ -122,7 +122,7 @@ function QuickRevision() {
       formData.append('file', images[0])
 
       const response = await fetch(
-        'http://127.0.0.1:8000/read-image',
+        `${API_BASE_URL}/read-image`,
         {
           method: 'POST',
           body: formData
@@ -171,7 +171,7 @@ async function generateQuestions() {
 
   try {
     const response = await fetch(
-      'http://127.0.0.1:8000/generate-questions',
+      `${API_BASE_URL}/generate-questions`,
       {
         method: 'POST',
         headers: {

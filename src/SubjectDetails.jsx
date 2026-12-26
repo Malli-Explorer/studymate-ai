@@ -1,4 +1,4 @@
-
+import { API_BASE_URL } from './api'
 import mammoth from 'mammoth'
 import { useState, useEffect } from 'react'
 import './SubjectDetails.css'
@@ -858,7 +858,7 @@ function SubjectDetails({ subject, onBack }) {
       setMaterialAnswer('')
 
       const response = await fetch(
-        'http://127.0.0.1:8000/ask-material',
+       `${API_BASE_URL}/ask-material` ,
         {
           method: 'POST',
           headers: {
@@ -904,7 +904,7 @@ function SubjectDetails({ subject, onBack }) {
 
   try {
     const response = await fetch(
-      'http://127.0.0.1:8000/summarize-material',
+      `${API_BASE_URL}/summarize-material`,
       {
         method: 'POST',
         headers: {

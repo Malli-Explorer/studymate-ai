@@ -1,4 +1,4 @@
-
+import { API_BASE_URL } from './api'
 import Auth from './Auth'
 import StudyPlanner from './StudyPlanner'
 import SavedSummaries from './SavedSummaries'
@@ -79,7 +79,7 @@ function App() {
 
     try {
       const response = await fetch(
-        `http://127.0.0.1:8000/ask?question=${encodeURIComponent(userQuestion)}`
+        `${API_BASE_URL}/ask?question=${encodeURIComponent(userQuestion)}`
       )
 
       const data = await response.json()
