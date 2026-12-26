@@ -24,7 +24,10 @@ app = FastAPI()
 # Allow React frontend to communicate with Python
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[
+    "http://localhost:5173",
+    "https://studymate-ai-liart.vercel.app",
+],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
