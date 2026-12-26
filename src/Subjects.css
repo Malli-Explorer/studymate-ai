@@ -1,0 +1,97 @@
+
+.subjects-page {
+  padding: 25px;
+}
+
+.subjects-page h1 {
+  margin-bottom: 8px;
+}
+
+.add-subject {
+  display: flex;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.add-subject input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.add-subject button {
+  padding: 12px 18px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.subjects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px;
+}
+
+.subject-card {
+  padding: 22px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: white;
+  cursor: pointer;
+}
+
+.subject-card span {
+  font-size: 28px;
+}
+
+.subject-card h3 {
+  margin: 12px 0 6px;
+}
+
+.subject-card p {
+  color: #64748b;
+  font-size: 14px;
+}
+/* SUBJECT HEADINGS — LIGHT MODE */
+.theme-light .subjects-page h1,
+.theme-light .subject-card h3 {
+  color: #172554;
+}
+
+/* SUBJECT HEADINGS — DARK MODE */
+.theme-dark .subjects-page h1,
+.theme-dark .subject-card h3 {
+  color: #ffffff;
+}
+
+/* SUBJECT HEADINGS — LAVENDER MODE */
+.theme-lavender .subjects-page h1,
+.theme-lavender .subject-card h3 {
+  color: #4c1d95;
+}
+
+/* SUBJECT CARD — DARK MODE */
+.theme-dark .subject-card {
+  background: #1e293b;
+  border-color: #475569;
+}
+
+.theme-dark .subject-card p {
+  color: #cbd5e1;
+}
+.delete-subject {
+  margin-top: 12px;
+  padding: 8px 12px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-subject:hover {
+  background: #b91c1c;
+}

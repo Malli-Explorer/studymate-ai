@@ -1,0 +1,178 @@
+
+.study-planner {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  color: var(--text-color, #1e293b);
+}
+
+.study-planner h2,
+.study-planner h3,
+.study-planner p,
+.study-planner label {
+  color: inherit;
+}
+
+.planner-progress,
+.planner-form,
+.session-card {
+  background: var(--card-background, #ffffff);
+  color: var(--text-color, #1e293b);
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 12px;
+  border: 1px solid var(--border-color, #cbd5e1);
+}
+
+.planner-progress {
+  text-align: center;
+}
+
+.progress-track {
+  width: 100%;
+  height: 12px;
+  background: #cbd5e1;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 15px 0;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #16a34a;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.planner-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.planner-form label {
+  font-weight: 600;
+}
+
+.planner-form input,
+.planner-form textarea {
+  padding: 12px;
+  border: 1px solid #94a3b8;
+  border-radius: 8px;
+  font-size: 15px;
+  width: 100%;
+  box-sizing: border-box;
+  background: var(--input-background, #ffffff);
+  color: var(--text-color, #1e293b);
+}
+
+.planner-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.planner-form button,
+.session-card button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.planner-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.session-card h3 {
+  margin-top: 0;
+}
+
+.session-card p {
+  line-height: 1.6;
+}
+
+.planner-sessions {
+  margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+  .study-planner {
+    padding: 12px;
+  }
+
+  .planner-progress,
+  .planner-form,
+  .session-card {
+    padding: 15px;
+  }
+}
+
+.daily-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.daily-stat-card {
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px;
+  background: rgba(120, 120, 120, 0.1);
+}
+
+.daily-stat-card h2 {
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+.daily-stat-card p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .daily-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+.weekly-day {
+  margin: 14px 0;
+}
+
+.weekly-day-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.notification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.notification-card {
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: rgba(120, 120, 120, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.notification-card p {
+  margin: 0;
+}
+
+.notification-card span {
+  font-size: 12px;
+  opacity: 0.7;
+}
